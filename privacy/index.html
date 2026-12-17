@@ -43,6 +43,7 @@ p{margin-bottom:12px}ul{padding-left:20px;margin-bottom:12px}li{margin-bottom:6p
 <li><strong>Notifications:</strong> if you allow them, a notification token for your device so we can send the topics you chose.</li>
 <li><strong>Neighborhood emails:</strong> only if you turn them on. We record when you opted in. Turn them off any time in the app or with the unsubscribe link in any email.</li>
 <li><strong>Crash reports:</strong> if the app crashes or hits an error, it sends a report so we can fix it: what went wrong, the screen, your phone model and system version, the app version and, if you're signed in, your account ID (a random code), so we can follow up if needed. Reports don't include your name, email or anything you typed. They’re kept for 30 days.</li>
+<li><strong>Bot check:</strong> when you create an account, sign in with your email or reset your password, Cloudflare Turnstile checks in the background that you're a person, not a bot. Nothing appears on screen. Cloudflare's handling of this is described in its <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a>.</li>
 <li><strong>Business owners and managers:</strong> the listing details and photos you add. Businesses that buy promotions pay through Stripe; we never see or store full card numbers.</li>
 </ul>
 <p>We don't collect your location.</p>
@@ -53,7 +54,7 @@ p{margin-bottom:12px}ul{padding-left:20px;margin-bottom:12px}li{margin-bottom:6p
 <h2>Data Storage &amp; Security</h2>
 <p>Your data is stored with Supabase, encrypted in transit, and protected by database rules so people can only see and change their own information.</p>
 <h2>Service Providers</h2>
-<p>These companies help run the app and only process data to provide their service to us: Supabase (database, sign-in and photo storage), Google Workspace (sending our emails), Expo and Apple or Google (delivering notifications), Apple and Google (only if you sign in with them), Stripe (business payments), Sentry (crash reports) and GitHub (website hosting and nightly database backups, kept 30 days).</p>
+<p>These companies help run the app and only process data to provide their service to us: Supabase (database, sign-in and photo storage), Google Workspace (sending our emails), Expo and Apple or Google (delivering notifications), Apple and Google (only if you sign in with them), Stripe (business payments), Sentry (crash reports), Cloudflare (the bot check) and GitHub (website hosting and nightly database backups, kept 30 days).</p>
 <h2>How Long We Keep It</h2>
 <p>We keep your account information while your account exists. Messages you send are kept so we can follow up, and are deleted with your account. Events you submitted that were published stay on the calendar without your name.</p>
 <h2>Deleting Your Account</h2>

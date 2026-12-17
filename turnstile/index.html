@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Checking…</title>
+</head><body style="margin:0;background:transparent">
+<div id="t"></div>
+<script>
+function send(m){m=JSON.stringify(m);
+  if(window.ReactNativeWebView)window.ReactNativeWebView.postMessage(m);
+  if(window.parent!==window)window.parent.postMessage(m,'*');}
+function go(){try{turnstile.render('#t',{sitekey:'0x4AAAAAAG08hMnQ8hc3BmNn',
+  callback:function(t){send({mh:'turnstile',token:t});},
+  'error-callback':function(c){send({mh:'turnstile',error:String(c||'error')});return true;},
+  'expired-callback':function(){send({mh:'turnstile',error:'expired'});}});}
+  catch(e){send({mh:'turnstile',error:'load'});}}
+setTimeout(function(){if(!window.turnstile)send({mh:'turnstile',error:'load'});},15000);
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer onload="go()"></script>
+</body></html>
